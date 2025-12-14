@@ -1,0 +1,13 @@
+{
+  "stake_currency": "USDT",
+  "exchange": {
+    "name": "bybit",
+    "type": "future",
+    "ccxt_config": {
+      "options": {
+        "defaultType": "swap",
+        "defaultSettle": "USDT"
+      }
+    }
+  }
+}

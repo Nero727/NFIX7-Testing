@@ -1,0 +1,21 @@
+{
+  "stake_currency": "USDT",
+  "exchange": {
+    "name": "bybit",
+    "type": "future",
+    "ccxt_config": {
+      "options": {
+        "defaultType": "swap",
+        "defaultSettle": "USDT"
+      }
+    }
+  },
+  "pairlists": [
+    {
+      "method": "VolumePairList",
+      "number_assets": 80,
+      "sort_key": "quoteVolume",
+      "refresh_period": 1800
+    }
+  ]
+}

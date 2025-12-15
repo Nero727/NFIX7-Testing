@@ -2,7 +2,7 @@
 
 x-common-settings:
   &common-settings
-  image: freqtradeorg/freqtrade:stable
+  image: freqtradeorg/freqtrade:stable_ui
   build:
     context: .
     dockerfile: "./docker/Dockerfile.custom"
@@ -20,8 +20,7 @@ x-common-settings:
     start_period: 40s
     start_interval: 5s
   env_file:
-    - path: .env
-      required: false # default true
+    - .env
 
 services:
   freqtrade:

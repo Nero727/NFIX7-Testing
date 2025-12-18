@@ -2,7 +2,7 @@
 
 x-common-settings:
   &common-settings
-  image: freqtradeorg/freqtrade:stable_ui
+  image: freqtradeorg/freqtrade:stable
   build:
     context: .
     dockerfile: "./docker/Dockerfile.custom"
@@ -26,6 +26,8 @@ services:
   freqtrade:
     <<: *common-settings
     container_name: ${FREQTRADE__BOT_NAME:-Example_Test_Account}_${FREQTRADE__EXCHANGE__NAME:-binance}_${FREQTRADE__TRADING_MODE:-futures}-${FREQTRADE__STRATEGY:-NostalgiaForInfinityX7}
+    environment:
+      TZ: Europe/Berlin
     ports:
       - "${FREQTRADE__API_SERVER__LISTEN_PORT:-8080}:${FREQTRADE__API_SERVER__LISTEN_PORT:-8080}"
     # Default command used when running `docker compose up`

@@ -15,7 +15,42 @@
       "method": "VolumePairList",
       "number_assets": 80,
       "sort_key": "quoteVolume",
-      "refresh_period": 1800
+      "refresh_period": 7200
+    },
+    {
+      "method": "AgeFilter",
+      "min_days_listed": 60
+    },
+    {
+      "method": "SpreadFilter",
+      "max_spread_ratio": 0.001,
+      "check_type": "percent"
+    },
+    {
+      "method": "VolatilityStructureFilter",
+      "timeframe": "5m",
+      "window_candles": 576,
+      "cache_ttl": 1800,
+      "jump_top_k": 5,
+      "jump_share_max": 0.3,
+      "kurtosis_max": 15.0,
+      "vol_ratio_max": 4.0,
+      "flat_sigma": 0.5,
+      "spike_sigma": 4.0,
+      "flat_prob_min": 0.75,
+      "spike_prob_min": 0.01
+    },
+    {
+      "method": "IndicatorIntegrityFilter",
+      "timeframe": "5m",
+      "window_candles": 200,
+      "cache_ttl": 1800,
+      "flat_epsilon": 0.0005,
+      "flat_pct_max": 0.3,
+      "rsi_length": 14,
+      "rsi_sat_pct_max": 0.4,
+      "dir_disagree_pct_max": 0.55,
+      "deadzone": 0.2
     }
   ]
 }

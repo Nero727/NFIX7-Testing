@@ -1,5 +1,5 @@
 ARG sourceimage=freqtradeorg/freqtrade
-ARG sourcetag=stable_ui
+ARG sourcetag=stable
 
 # Stage 1: Build dependencies
 FROM ${sourceimage}:${sourcetag} AS builder
